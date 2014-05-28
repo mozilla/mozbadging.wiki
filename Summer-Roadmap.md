@@ -1,7 +1,5 @@
 ## Rough roadmap
 
-### Backlog
-
 
 ### Heartbeat ending May 30
 
@@ -17,6 +15,7 @@
 
 * MDN can push badges to badgeapi for pickup by mozillians
 
-###Later summer
+### Backlog
 * we have a plan for display on Mozillians.org (rough API?)
 * Mozillians can display badgeapi badges in staging or dev environment
+* Users can decide which badges to display where
