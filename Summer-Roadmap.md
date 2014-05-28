@@ -2,10 +2,10 @@
 
 ### High-level summer goals:
 
-    * Possible to track badge issuance for counting contributors and to generate departmental badge dashboards
+* Possible to track badge issuance for counting contributors and to generate departmental badge dashboards
 
-    * Visual and UX (and possibly issuing functionality) refresh of badges.mozilla.org
-* 1. Mozilla staff can design and issue contributor badges via badges.mozilla.org using visual templates
+* Visual and UX (and possibly issuing functionality) refresh of badges.mozilla.org
+1. Mozilla staff can design and issue contributor badges via badges.mozilla.org using visual templates
 
     Make it look better + more welcoming
 
