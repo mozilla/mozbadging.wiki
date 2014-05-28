@@ -3,7 +3,7 @@
 
 ### Heartbeat ending May 30
 
-* badgekit hosted on badgeapi.allizom.org (or something), webmaker switches to it
+* Badgekit hosted on badgeapi.allizom.org (or something), webmaker switches to it
 * Visual studio testable
 * Contributor badges counted in adhoctribution
 
@@ -16,6 +16,6 @@
 * MDN can push badges to badgeapi for pickup by mozillians
 
 ### Backlog
-* we have a plan for display on Mozillians.org (rough API?)
+* We have a plan for display on Mozillians.org (rough API?)
 * Mozillians can display badgeapi badges in staging or dev environment
 * Users can decide which badges to display where
