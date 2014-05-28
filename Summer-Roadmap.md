@@ -2,24 +2,12 @@
 
 ### High-level summer goals:
 
-* Possible to track badge issuance for counting contributors and to generate departmental badge dashboards
-
-*** Visual and UX (and possibly issuing functionality) refresh of badges.mozilla.org**
-Mozilla staff can design and issue contributor badges via badges.mozilla.org using visual templates
-
-    Make it look better + more welcoming
-
-    Make it easier to use for existing functionality
-
-    Make it easiest to design & issue contributor badges
-
-    Make it integrated with contributor tracking and counting strategic goal.
-
-    Making it easy for other Mozilla teams to display badges (e.g. Webmaker profiles & Mozillians.org)
-
-    this will largely be documentation work on our end I think
-
-    Integration with existing badging systems like MDN
+Make it possible for Mozilla staff to:
+* Have an easier experience issuing badges via badges.mozilla.org per refreshed visual design and UX (and possibly issuing functionality) 
+* Design contributor badges via badges.mozilla.org using visual templates
+* Track badge issuance for counting contributors, including integration with departmental dashboards and contributor tracking towards organizational goals
+* Integrate newly designed badges with legacy systems
+* Display badges on Mozilla properties (e.g. Webmaker profiles & Mozillians.org)
 
 ### Heartbeat I ending May 30
 
