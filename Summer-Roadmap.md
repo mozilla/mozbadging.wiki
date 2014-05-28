@@ -11,9 +11,10 @@ Make it possible for Mozilla staff to:
 
 ### Heartbeat I ending May 30
 
-* Badgekit hosted on Badgeapi.allizom.org (or another URL); Webmaker switches to it;
-* Visual studio testable;
-* Contributor badges counted in Adam's systems.
+Building for these Mozilla staff experiences:
+* Webmaker team can switch to Badgekit instance hosted on a new URL;
+* Core b.m.o. team can test visual templates within studio;
+* Adam's systems can count contributor badges.
 
 ### Heartbeat II ending June 13
 
@@ -25,9 +26,14 @@ Building for these Mozilla staff experiences:
 
 ### Heartbeat III ending June 27
 
-* MDN can push badges to badgeapi for pickup by mozillians
+Building for these user experiences:
+* MDN can push badges to BadgeAPI for eventual display on Mozillians.org. MDN can make it so that django-badger automatically pushes badges to BadgeAPI for central counting and central display hooks;
+* As a visitor to b.m.o., the aesthetics and UX of the site feel even better;
+* As a community manager, I can see a simple dashboard of the contributor badges that my team has issued (including historical counts, growth curve, etc.);
+* As an individual Mozillian, I know where I can go to modify my blog to display my badges.
+
 
 ### Backlog
-* We have a plan for display on Mozillians.org (rough API?)
-* Mozillians can display badgeapi badges in staging or dev environment
-* Users can decide which badges to display where
+Building for these user experiences:
+* As a visitor to Mozillians.org profile pages, I can see the badges that my fellow Mozillians have earned, find out more about them, and discover how I can earn them too;
+* As a badged Mozillian, I can decide which badges to display where.
