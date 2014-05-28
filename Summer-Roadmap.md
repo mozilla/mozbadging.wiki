@@ -5,6 +5,7 @@
 * badgekit hosted on badgeapi.allizom.org (or something), webmaker switches to it
 * we have a plan for display on Mozillians.org (rough API?)
 * Visual studio testable
+* Contributor badges counted in adhoctribution
 
 ### Heartbeat ending June 13
 
