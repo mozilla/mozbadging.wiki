@@ -3,8 +3,8 @@
 ### High-level summer goals:
 
 Make it possible for Mozilla staff to:
-* Have an easier experience issuing badges via badges.mozilla.org per refreshed visual design and UX (and possibly issuing functionality);
-* Design contributor badges via badges.mozilla.org using visual templates;
+* Have an easier experience issuing badges via badges.mozilla.org ("badges.m.o.") per refreshed visual design and UX (and possibly issuing functionality);
+* Design contributor badges via badges.m.o. using visual templates;
 * Track badge issuance for counting contributors, including integration with departmental dashboards and contributor tracking towards organizational goals;
 * Integrate newly designed badges with legacy systems;
 * Display badges on Mozilla properties (e.g. Webmaker profiles & Mozillians.org).
@@ -13,21 +13,21 @@ Make it possible for Mozilla staff to:
 
 Building for these Mozilla staff experiences:
 * Webmaker team can switch to Badgekit instance hosted on a new URL;
-* Core b.m.o. team can test visual templates within studio;
+* Core badges.m.o. team can test visual templates within studio;
 
 ### Heartbeat II ending June 13
 
 Building for these Mozilla staff experiences:
-* As a repeat visitor to b.m.o., I am pleased to use the visual refresh; as a new visitor, it is clear what I can do using the site;
-* As a user of b.m.o., I am able to do all "generic" (eg. not-MDN) contributor badging tasks from a single website. [We expect that b.m.o will become a front-end of existing stack + Badgekit + webhooks to counting, but that's invisible to users];
-* As a community manager, I can easily design and issue badges using badges.mozilla.org and Mozilla visual template.
+* As a repeat visitor to badges.m.o., I am pleased to use the visual refresh; as a new visitor, it is clear what I can do using the site;
+* As a user of badges.m.o., I am able to do all "generic" (eg. not-MDN) contributor badging tasks from a single website. [We expect that badges.m.o will become a front-end of existing stack + Badgekit + webhooks to counting, but that's invisible to users];
+* As a community manager, I can easily design and issue badges using badges.m.o. and Mozilla visual template.
 * Adam's systems can count contributor badges.
 
 ### Heartbeat III ending June 27
 
 Building for these user experiences:
 * MDN can push badges to BadgeAPI for eventual display on Mozillians.org. MDN can make it so that django-badger automatically pushes badges to BadgeAPI for central counting and central display hooks;
-* As a visitor to b.m.o., the aesthetics and UX of the site feel even better;
+* As a visitor to badges.m.o., the aesthetics and UX of the site feel even better;
 * As a community manager, I can see a simple dashboard of the contributor badges that my team has issued (including historical counts, growth curve, etc.);
 * As an individual Mozillian, I know where I can go to modify my blog to display my badges.
 
