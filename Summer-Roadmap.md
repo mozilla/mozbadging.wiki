@@ -20,8 +20,8 @@ Building for these Mozilla staff experiences:
 Building for these Mozilla staff experiences:
 * As a repeat visitor to badges.m.o., I am pleased to use the visual refresh (https://github.com/mozilla/mozbadging/issues/3); as a new visitor, it is clear what I can do using the site;
 * As a user of badges.m.o., I am able to do all "generic" (eg. not-MDN) contributor badging tasks from a single website. [We expect that badges.m.o will become a front-end of existing stack + Badgekit + webhooks to counting, but that's invisible to users];
-* As a community manager, I can easily design and issue badges using badges.m.o. and Mozilla visual template.
-* Adam's systems can count contributor badges.
+* As a community manager, I can easily design and issue badges using badges.m.o. and Mozilla visual template;
+* Adam's systems can count contributor badges (https://github.com/mozilla/mozbadging/issues/7).
 
 ### Heartbeat III ending June 27
 
