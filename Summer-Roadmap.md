@@ -14,7 +14,6 @@ Make it possible for Mozilla staff to:
 Building for these Mozilla staff experiences:
 * Webmaker team can switch to Badgekit instance hosted on a new URL;
 * Core b.m.o. team can test visual templates within studio;
-* Adam's systems can count contributor badges.
 
 ### Heartbeat II ending June 13
 
@@ -22,7 +21,7 @@ Building for these Mozilla staff experiences:
 * As a repeat visitor to b.m.o., I am pleased to use the visual refresh; as a new visitor, it is clear what I can do using the site;
 * As a user of b.m.o., I am able to do all "generic" (eg. not-MDN) contributor badging tasks from a single website. [We expect that b.m.o will become a front-end of existing stack + Badgekit + webhooks to counting, but that's invisible to users];
 * As a community manager, I can easily design and issue badges using badges.mozilla.org and Mozilla visual template.
-
+* Adam's systems can count contributor badges.
 
 ### Heartbeat III ending June 27
 
