@@ -26,7 +26,7 @@ Building for these Mozilla staff experiences:
 ### Heartbeat III ending June 27
 
 Building for these user experiences:
-* MDN can push badges to BadgeAPI for eventual display on Mozillians.org. MDN can make it so that django-badger automatically pushes badges to BadgeAPI for central counting and central display hooks;
+* MDN can push badges to BadgeAPI for eventual display on Mozillians.org. MDN can make it so that django-badger automatically pushes badges to BadgeAPI for central counting and central display hooks (https://github.com/mozilla/mozbadging/issues/1);
 * As a visitor to badges.m.o., the aesthetics and UX of the site feel even better;
 * As a community manager, I can see a simple dashboard of the contributor badges that my team has issued (including historical counts, growth curve, etc.);
 * As an individual Mozillian, I know where I can go to modify my blog to display my badges.
