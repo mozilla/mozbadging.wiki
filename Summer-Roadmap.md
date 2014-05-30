@@ -12,7 +12,7 @@ Make it possible for Mozilla staff to:
 ### Heartbeat I ending May 30
 
 Building for these Mozilla staff experiences:
-* Webmaker team can switch to Badgekit instance hosted on a new URL;
+* Webmaker team can switch to Badgekit instance hosted on a new URL (https://github.com/mozilla/mozbadging/issues/1)
 * Core badges.m.o. team can test visual templates within studio (https://github.com/mozilla/mozbadging/issues/3).
 
 ### Heartbeat II ending June 13
