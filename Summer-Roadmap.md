@@ -9,13 +9,13 @@ Make it possible for Mozilla staff to:
 * Integrate newly designed badges with legacy systems;
 * Display badges on Mozilla properties (e.g. Webmaker profiles & Mozillians.org).
 
-### Heartbeat I ending May 30
+### [Heartbeat I ending May 30](https://github.com/mozilla/mozbadging/issues?milestone=1&state=open)
 
 Building for these Mozilla staff experiences:
 * Webmaker team can switch to Badgekit instance hosted on a new URL (https://github.com/mozilla/mozbadging/issues/1)
 * Core badges.m.o. team can test visual templates within studio (https://github.com/mozilla/mozbadging/issues/3).
 
-### Heartbeat II ending June 13
+### [Heartbeat II ending June 13](https://github.com/mozilla/mozbadging/issues?milestone=2&state=open)
 
 Building for these Mozilla staff experiences:
 * As a repeat visitor to badges.m.o., I am pleased to use the visual refresh (https://github.com/mozilla/mozbadging/issues/3); as a new visitor, it is clear what I can do using the site;
@@ -23,7 +23,7 @@ Building for these Mozilla staff experiences:
 * As a community manager, I can easily design and issue badges using badges.m.o. and Mozilla visual template;
 * Adam's systems can count contributor badges (https://github.com/mozilla/mozbadging/issues/7).
 
-### Heartbeat III ending June 27
+### [Heartbeat III ending June 27](https://github.com/mozilla/mozbadging/issues?milestone=3&state=open)
 
 Building for these user experiences:
 * MDN can push badges to BadgeAPI for eventual display on Mozillians.org. MDN can make it so that django-badger automatically pushes badges to BadgeAPI for central counting and central display hooks (https://github.com/mozilla/mozbadging/issues/1);
@@ -31,6 +31,7 @@ Building for these user experiences:
 * As a community manager, I can see a simple dashboard of the contributor badges that my team has issued (including historical counts, growth curve, etc.);
 * As an individual Mozillian, I know where I can go to modify my blog to display my badges.
 
+### [Heartbeat IV ending July 11](https://github.com/mozilla/mozbadging/issues?milestone=4&state=open)
 
 ### Backlog
 Building for these user experiences:
